@@ -10,6 +10,14 @@
   "automerge": true,
   "platformAutomerge": true,
   "reviewers": ["team:maintainers"],
+  "prConcurrentLimit": 1,
+  "rebaseWhen": "behind-base-branch",
+  "minimumReleaseAge": "7 days",
+  "vulnerabilityAlerts": {
+    "enabled": true,
+    "minimumReleaseAge": null,
+    "schedule": []
+  },
   "packageRules": [
     {
       "description": "Group dprint plugin updates when two or more are available",
