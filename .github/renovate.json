@@ -10,13 +10,21 @@
   "automerge": true,
   "platformAutomerge": true,
   "reviewers": ["team:maintainers"],
-  "schedule": ["before 11am on the first day of the month"],
+  "prConcurrentLimit": 1,
+  "rebaseWhen": "behind-base-branch",
+  "minimumReleaseAge": "7 days",
+  "vulnerabilityAlerts": {
+    "enabled": true,
+    "minimumReleaseAge": null,
+    "schedule": []
+  },
   "packageRules": [
     {
       "description": "Group dprint plugin updates when two or more are available",
       "matchManagers": ["custom.regex"],
       "matchDatasources": ["npm"],
       "matchFileNames": ["dprint.json"],
+      "extends": ["schedule:monthly"],
       "groupName": "dprint plugins",
       "minimumGroupSize": 2
     }
