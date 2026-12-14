@@ -24,6 +24,7 @@ jobs:
   build_and_preview:
     name: build_and_preview
     permissions:
+      checks: write # Create the Firebase deployment check.
       contents: read
       pull-requests: write # Post the Firebase preview URL to the PR.
     if: ${{ (github.event.pull_request.head.repo.full_name == github.repository) && (! contains(github.actor, '[bot]')) }}
