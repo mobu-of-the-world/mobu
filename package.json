@@ -19,9 +19,7 @@
     "all-contributors-cli": "6.26.1",
     "dprint": "0.57.0",
     "esbuild": "0.28.2",
-    "glob": "11.1.0",
     "oxlint": "1.97.0",
-    "tsx": "4.23.15",
     "typescript": "5.9.3",
     "vite": "6.4.5"
   },
@@ -29,7 +27,7 @@
     "start": "vite",
     "prebuild": "tsc",
     "build": "vite build",
-    "test": "glob -c \"node --import tsx --no-warnings --test\" \"./src/**/*.test.ts\"",
+    "test": "node --no-warnings --test \"./src/**/*.test.ts\"",
     "format:check": "dprint check",
     "format:fix": "dprint fmt",
     "lint": "oxlint --react-plugin --deny-warnings"

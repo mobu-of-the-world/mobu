@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert";
-import { movePosition } from "./listHelpers";
+import { movePosition } from "./listHelpers.ts";
 
 describe("movePosition", () => {
   it("does not change given users", () => {

@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert";
-import { buildClassNames } from "./cssHelpers";
+import { buildClassNames } from "./cssHelpers.ts";
 
 describe("buildClassNames", () => {
   it("returns combined classnames as a string that trimmed empty", () => {
