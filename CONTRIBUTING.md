@@ -16,7 +16,7 @@ Checks JavaScript and TypeScript files with oxlint. Run `npm run format:check` t
 ### `npm test`
 
 Launches the test runner.\
-See the section about [Test runner](https://nodejs.org/docs/latest-v18.x/api/test.html) for more information.
+See the section about [Test runner](https://nodejs.org/docs/latest-v22.x/api/test.html) for more information.
 
 ### `npm run build`
 
@@ -25,10 +25,9 @@ It correctly bundles React in production mode and optimizes the build for the be
 
 ## How to run repl
 
-```ts
-❯ npx tsx
-> const n: string = 42; // You can write with TypeScript except actual type checking
-> const { shuffleArray } = await import('./src/common/listHelpers');
+```js
+❯ node
+> const { shuffleArray } = await import('./src/common/listHelpers.ts');
 undefined
 > shuffleArray([1, 2, 3, 4, 5]);
 [ 4, 2, 1, 3, 5 ]

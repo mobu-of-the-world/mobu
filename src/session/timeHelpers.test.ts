@@ -1,4 +1,4 @@
-import { readableElapsedTime } from "./timeHelpers";
+import { readableElapsedTime } from "./timeHelpers.ts";
 import { describe, it } from "node:test";
 import assert from "node:assert";
 

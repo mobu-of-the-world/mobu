@@ -1,4 +1,4 @@
-import { assertIsDefined } from "./typeguard";
+import { assertIsDefined } from "./typeguard.ts";
 
 export const shuffleArray = <T>(array: readonly T[]): T[] => {
   const dup = [...array];
