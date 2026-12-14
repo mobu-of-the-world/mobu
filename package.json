@@ -21,7 +21,7 @@
     "esbuild": "0.28.2",
     "oxlint": "1.97.0",
     "typescript": "5.9.3",
-    "vite": "6.4.5"
+    "vite": "6.4.6"
   },
   "scripts": {
     "start": "vite",
