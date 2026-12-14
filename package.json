@@ -9,7 +9,6 @@
     "react-dom": "18.3.1"
   },
   "devDependencies": {
-    "@node-rs/deno-lint": "1.20.4",
     "@testing-library/react": "16.3.3",
     "@testing-library/user-event": "14.6.13",
     "@tsconfig/vite-react": "3.4.0",
@@ -21,6 +20,7 @@
     "dprint": "0.57.0",
     "esbuild": "0.28.2",
     "glob": "11.1.0",
+    "oxlint": "1.97.0",
     "tsx": "4.23.15",
     "typescript": "5.9.3",
     "vite": "6.4.5"
@@ -32,7 +32,7 @@
     "test": "glob -c \"node --import tsx --no-warnings --test\" \"./src/**/*.test.ts\"",
     "format:check": "dprint check",
     "format:fix": "dprint fmt",
-    "lint": "denolint"
+    "lint": "oxlint --react-plugin --deny-warnings"
   },
   "browserslist": {
     "production": [

@@ -1,8 +1,0 @@
-{
-  "files": {
-    "exclude": ["node_modules/", "build/"]
-  },
-  "rules": {
-    "tags": ["recommended"]
-  }
-}

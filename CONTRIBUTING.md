@@ -7,8 +7,11 @@
 Runs the app in the development mode.<br />
 Open [http://localhost:5173/](http://localhost:5173/) to view it in your browser.
 
-The page will reload when you make changes.<br />
-You may also see any lint errors in the console.
+The page will reload when you make changes.
+
+### `npm run lint`
+
+Checks JavaScript and TypeScript files with oxlint. Run `npm run format:check` to check formatting with dprint.
 
 ### `npm test`
 
