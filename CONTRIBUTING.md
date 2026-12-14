@@ -18,6 +18,10 @@ Checks JavaScript and TypeScript files with oxlint. Run `npm run format:check` t
 Launches the test runner.\
 See the section about [Test runner](https://nodejs.org/docs/latest-v26.x/api/test.html) for more information.
 
+### `npm run test:e2e`
+
+Run the Chromium smoke tests against a production build. Install Chromium first with `npx playwright install chromium`.
+
 ### `npm run build`
 
 Builds the app for production to the `build` folder.<br />
