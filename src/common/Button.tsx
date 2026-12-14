@@ -1,3 +1,5 @@
+import type { JSX } from "react";
+
 import css from "./Button.module.css";
 import { buildClassNames } from "./cssHelpers";
 
