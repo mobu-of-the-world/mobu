@@ -16,7 +16,7 @@ Checks JavaScript and TypeScript files with oxlint. Run `npm run format:check` t
 ### `npm test`
 
 Launches the test runner.\
-See the section about [Test runner](https://nodejs.org/docs/latest-v22.x/api/test.html) for more information.
+See the section about [Test runner](https://nodejs.org/docs/latest-v26.x/api/test.html) for more information.
 
 ### `npm run build`
 
