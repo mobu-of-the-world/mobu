@@ -12,23 +12,39 @@ name: Deploy to Firebase Hosting on PR
       - '.vscode/**'
       - 'dprint.json'
       - 'renovate.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build_and_preview:
+    name: build_and_preview
+    permissions:
+      contents: read
+      pull-requests: write # Post the Firebase preview URL to the PR.
     if: ${{ (github.event.pull_request.head.repo.full_name == github.repository) && (! contains(github.actor, '[bot]')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v7.0.1
-      - uses: actions/setup-node@v7.2.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           cache: npm
           node-version-file: '.node-version'
       - name: install dependencies
         run: npm ci --ignore-scripts
       - name: Specify actual commit ref for revisions
-        run: echo VITE_COMMIT_REF=${{ github.event.pull_request.head.sha }} > .env
+        env:
+          COMMIT_REF: ${{ github.event.pull_request.head.sha }}
+        run: echo "VITE_COMMIT_REF=$COMMIT_REF" > .env
       - run: npm run build
-      - uses: FirebaseExtended/action-hosting-deploy@v0.11.0
+      - uses: FirebaseExtended/action-hosting-deploy@500ac625ca2dd40cbd15f7659af953801858032a # v0.11.0
         with:
           repoToken: '${{ secrets.GITHUB_TOKEN }}'
           firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_MOBU_WAIWAI }}'
