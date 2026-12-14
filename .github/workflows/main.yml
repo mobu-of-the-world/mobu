@@ -88,6 +88,33 @@ jobs:
         run: npm ci --ignore-scripts
       - run: npm run build
 
+  e2e:
+    name: e2e
+    timeout-minutes: 10
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          cache: npm
+          node-version-file: '.node-version'
+      - name: install dependencies
+        run: npm ci --ignore-scripts
+      - name: install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: run E2E tests
+        run: npm run test:e2e
+      - uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
+        if: ${{ !cancelled() && failure() }}
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7
+
   lint:
     name: lint
     timeout-minutes: 5
