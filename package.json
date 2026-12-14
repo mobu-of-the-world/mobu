@@ -17,7 +17,7 @@
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "4.7.0",
-    "dprint": "0.57.0",
+    "dprint": "0.66.2",
     "esbuild": "0.28.2",
     "oxlint": "1.97.0",
     "typescript": "5.9.3",
