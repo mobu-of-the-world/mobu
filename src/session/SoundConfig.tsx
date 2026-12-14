@@ -1,3 +1,5 @@
+import type { JSX } from "react";
+
 import Checkbox from "../common/Checkbox";
 import Text from "../common/Text";
 
