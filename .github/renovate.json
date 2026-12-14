@@ -22,6 +22,10 @@
   },
   "packageRules": [
     {
+      "matchPackageNames": ["vite", "@tsconfig/vite-react", "@vitejs/plugin-react"],
+      "groupName": "vite"
+    },
+    {
       "description": "Group dprint plugin updates when two or more are available",
       "matchManagers": ["custom.regex"],
       "matchDatasources": ["npm"],
