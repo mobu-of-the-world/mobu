@@ -1,29 +1,9 @@
 {
   "name": "mobu",
   "version": "0.1.0",
-  "type": "module",
   "private": true,
   "homepage": "./",
-  "dependencies": {
-    "react": "19.3.1",
-    "react-dom": "19.3.1"
-  },
-  "devDependencies": {
-    "@all-contributors/cli": "7.2.1",
-    "@playwright/test": "1.66.0",
-    "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.14",
-    "@tsconfig/vite-react": "8.1.2",
-    "@types/node": "26.6.12",
-    "@types/react": "19.3.3",
-    "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.3.1",
-    "dprint": "0.66.2",
-    "esbuild": "0.28.2",
-    "oxlint": "1.97.0",
-    "typescript": "7.0.2",
-    "vite": "8.4.1"
-  },
+  "type": "module",
   "scripts": {
     "start": "vite",
     "prebuild": "tsc",
@@ -45,5 +25,25 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@all-contributors/cli": "7.2.1",
+    "@playwright/test": "1.66.0",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.14",
+    "@tsconfig/vite-react": "8.1.2",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "dprint": "0.66.2",
+    "esbuild": "0.28.2",
+    "oxlint": "1.97.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.1"
   }
 }
