@@ -10,5 +10,15 @@
   "automerge": true,
   "platformAutomerge": true,
   "reviewers": ["team:maintainers"],
-  "schedule": ["before 11am on the first day of the month"]
+  "schedule": ["before 11am on the first day of the month"],
+  "packageRules": [
+    {
+      "description": "Group dprint plugin updates when two or more are available",
+      "matchManagers": ["custom.regex"],
+      "matchDatasources": ["npm"],
+      "matchFileNames": ["dprint.json"],
+      "groupName": "dprint plugins",
+      "minimumGroupSize": 2
+    }
+  ]
 }
